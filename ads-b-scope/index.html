@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADS-B Scope — ADS-B RECEIVER DISPLAY | Dr Stuart Woolley</title>
+<meta name="description" content="ADS-B receiver display app for iPhone and iPad. Reads the aircraft.json your own home feeder already serves on your network, from the dump1090 family of decoders, dump1090-fa, readsb and PiAware among them, found from an address with the path probed for you. Every aircraft heard on a map, drawn as a silhouette of its type family and turned to its track, with trails, labels that never overlap, military and VFR highlights, and a range rose showing the furthest your antenna has heard in every direction. Filter by altitude, kind, position source, callsign, type and squawk. Aircraft detail carries registration, type and operator from 6,243 airline designators, the selected altitude and heading, autopilot modes, airspeeds, Mach and QNH the aircraft sends, wind and temperature at the aircraft, and its closest approach to your receiver. Watch any address, registration, callsign or type, with alerts for emergency squawks and for low aircraft close by. A log keeps every sighting by day, with the busiest hour, top operators and top types, and CSV export. Local SIGMETs from AviationWeather.gov drawn over the map, with aircraft inside a warning ringed. Record the live feed, replay it at speed, and share a sighting as a map card. A demo feed round Shannon runs with no receiver at all. Set in B612, the typeface created for Airbus cockpit screens. Runs natively on iPad in every orientation, with an optional sidebar in place of the tab bar and the detail beside its list, and is ready for iPhone Duo open or closed, keeping the status strip and controls clear of the tab bar at the side of the outer display. No account and no tracking. Built for home ADS-B feeders and plane spotters. Not for navigation.">
+<meta property="og:title" content="ADS-B Scope — ADS-B RECEIVER DISPLAY">
+<meta property="og:description" content="ADS-B receiver display app for iPhone and iPad. Reads the aircraft.json your own home feeder already serves on your network, from the dump1090 family of decoders, dump1090-fa, readsb and PiAware among them, found from an address with the path probed for you. Every aircraft heard on a map, drawn as a silhouette of its type family and turned to its track, with trails, labels that never overlap, military and VFR highlights, and a range rose showing the furthest your antenna has heard in every direction. Filter by altitude, kind, position source, callsign, type and squawk. Aircraft detail carries registration, type and operator from 6,243 airline designators, the selected altitude and heading, autopilot modes, airspeeds, Mach and QNH the aircraft sends, wind and temperature at the aircraft, and its closest approach to your receiver. Watch any address, registration, callsign or type, with alerts for emergency squawks and for low aircraft close by. A log keeps every sighting by day, with the busiest hour, top operators and top types, and CSV export. Local SIGMETs from AviationWeather.gov drawn over the map, with aircraft inside a warning ringed. Record the live feed, replay it at speed, and share a sighting as a map card. A demo feed round Shannon runs with no receiver at all. Set in B612, the typeface created for Airbus cockpit screens. Runs natively on iPad in every orientation, with an optional sidebar in place of the tab bar and the detail beside its list, and is ready for iPhone Duo open or closed, keeping the status strip and controls clear of the tab bar at the side of the outer display. No account and no tracking. Built for home ADS-B feeders and plane spotters. Not for navigation.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://fractaldoctor.github.io/AppShowcase/image.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://fractaldoctor.github.io/AppShowcase/ads-b-scope/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230a0a0a'/><text x='3' y='24' font-family='monospace' font-size='22' fill='%2333ff33'>></text><text x='16' y='24' font-family='monospace' font-size='22' fill='%2333ff33'>_</text></svg>">
+<link rel="stylesheet" href="https://fractaldoctor.com/css/mainframe.css?v=08d5407e">
+<script src="https://fractaldoctor.com/js/console.js?v=08d5407e" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ADS-B Scope",
+  "operatingSystem": "iOS",
+  "applicationCategory": "ReferenceApplication",
+  "author": {
+    "@type": "Person",
+    "name": "Dr Stuart Woolley"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0.99",
+    "priceCurrency": "EUR"
+  },
+  "description": "ADS-B receiver display app for iPhone and iPad. Reads the aircraft.json your own home feeder already serves on your network, from the dump1090 family of decoders, dump1090-fa, readsb and PiAware among them, found from an address with the path probed for you. Every aircraft heard on a map, drawn as a silhouette of its type family and turned to its track, with trails, labels that never overlap, military and VFR highlights, and a range rose showing the furthest your antenna has heard in every direction. Filter by altitude, kind, position source, callsign, type and squawk. Aircraft detail carries registration, type and operator from 6,243 airline designators, the selected altitude and heading, autopilot modes, airspeeds, Mach and QNH the aircraft sends, wind and temperature at the aircraft, and its closest approach to your receiver. Watch any address, registration, callsign or type, with alerts for emergency squawks and for low aircraft close by. A log keeps every sighting by day, with the busiest hour, top operators and top types, and CSV export. Local SIGMETs from AviationWeather.gov drawn over the map, with aircraft inside a warning ringed. Record the live feed, replay it at speed, and share a sighting as a map card. A demo feed round Shannon runs with no receiver at all. Set in B612, the typeface created for Airbus cockpit screens. Runs natively on iPad in every orientation, with an optional sidebar in place of the tab bar and the detail beside its list, and is ready for iPhone Duo open or closed, keeping the status strip and controls clear of the tab bar at the side of the outer display. No account and no tracking. Built for home ADS-B feeders and plane spotters. Not for navigation."
+}
+</script>
+</head>
+<body class="narrow" data-group="aviation">
+<div class="screen">
+
+  <header class="masthead">
+    <span class="system">FDOC07</span>
+    <span class="title">APPLICATION CATALOGUE ── AVIATION</span>
+    <span class="position">ADS-B RECEIVER DISPLAY</span>
+  </header>
+
+  <form class="command" autocomplete="off">
+    <label for="cmd">COMMAND ===&gt;</label>
+    <input id="cmd" name="cmd" spellcheck="false" aria-label="Command">
+    <span class="scroll">SCROLL ===&gt; PAGE</span>
+  </form>
+  <p class="message">ENTER HELP FOR COMMANDS · PF3 RETURNS TO THE CATALOGUE</p>
+
+  <main>
+    <nav class="crumbs"><a href="../">◀ ALL APPS</a> / AVIATION</nav>
+
+    <article class="panel product">
+      <h1>ADS-B Scope</h1>
+      <p class="tag">ADS-B RECEIVER DISPLAY</p>
+      <p class="summary">Your own ADS-B receiver on a native display. Every aircraft your dump1090, readsb or PiAware feeder hears, drawn by type on a map with trails and a range rose, with watch alerts, a searchable log, local SIGMETs and recordings to replay. Native on iPad in every orientation, with an optional sidebar, and ready for iPhone Duo open or closed. Not for navigation.</p>
+      <p class="detail">ADS-B receiver display app for iPhone and iPad. Reads the aircraft.json your own home feeder already serves on your network, from the dump1090 family of decoders, dump1090-fa, readsb and PiAware among them, found from an address with the path probed for you. Every aircraft heard on a map, drawn as a silhouette of its type family and turned to its track, with trails, labels that never overlap, military and VFR highlights, and a range rose showing the furthest your antenna has heard in every direction. Filter by altitude, kind, position source, callsign, type and squawk. Aircraft detail carries registration, type and operator from 6,243 airline designators, the selected altitude and heading, autopilot modes, airspeeds, Mach and QNH the aircraft sends, wind and temperature at the aircraft, and its closest approach to your receiver. Watch any address, registration, callsign or type, with alerts for emergency squawks and for low aircraft close by. A log keeps every sighting by day, with the busiest hour, top operators and top types, and CSV export. Local SIGMETs from AviationWeather.gov drawn over the map, with aircraft inside a warning ringed. Record the live feed, replay it at speed, and share a sighting as a map card. A demo feed round Shannon runs with no receiver at all. Set in B612, the typeface created for Airbus cockpit screens. Runs natively on iPad in every orientation, with an optional sidebar in place of the tab bar and the detail beside its list, and is ready for iPhone Duo open or closed, keeping the status strip and controls clear of the tab bar at the side of the outer display. No account and no tracking. Built for home ADS-B feeders and plane spotters. Not for navigation.</p>
+      <a class="action" href="https://apps.apple.com/ie/app/ads-b-scope/id6842455257" target="_blank" rel="noopener">VIEW ON APP STORE</a>
+    </article>
+
+    <section class="panel">
+      <h2><span>RELATED APPLICATIONS</span><span class="ref">5</span></h2>
+      <ul class="catalogue">
+        <li><a href="../irish-airports/"><span class="name">Irish Airports</span><span class="tag">IRISH AIRFIELD GUIDE</span><span class="desc">Every airfield on the island of Ireland. 153 open fields from Dublin and Shannon to farm strips, microlight fields, island aerodromes and heliports, with runways, frequencies, live METAR and TAF, 33 lost airfields and a logbook of passport stamps. Native on iPad in every orientation, and ready for iPhone Duo in every pose.</span></a></li>
+        <li><a href="../phosphorwx/"><span class="name">PhosphorWX</span><span class="tag">AVIATION WEATHER</span><span class="desc">Live METAR and TAF for 942 airports worldwide, every field decoded, on a flight-deck glass display or a green or amber phosphor terminal. A flight-category map, code search and a widget. Native on iPad in every orientation, and ready for iPhone Duo in every pose.</span></a></li>
+        <li><a href="../world-airports/"><span class="name">World Airports</span><span class="tag">GLOBAL REFERENCE</span><span class="desc">Comprehensive global airport reference. ICAO/IATA codes, frequencies, runways, and maps. Native iPad split view.</span></a></li>
+        <li><a href="../world-navaids/"><span class="name">World Navaids</span><span class="tag">NAVAID REFERENCE</span><span class="desc">Every VOR, NDB, DME and TACAN in the world, 11,008 beacons in 231 countries. The radial you sit on, the bearing to each beacon, Morse idents drawn as charts print them, and airport-to-airport routes out to Microsoft Flight Simulator and X-Plane. Native on iPad in every orientation, with an optional sidebar, and ready for iPhone Duo in every pose. Not for navigation.</span></a></li>
+        <li><a href="../world-sigmets/"><span class="name">World SIGMETs</span><span class="tag">AVIATION HAZARD MONITOR</span><span class="desc">Every SIGMET in force on the planet, drawn as its warning area with its levels, movement and expiry, and the countries each one touches. Turbulence and icing reports from aircraft at altitude, and wind barbs tracing the jet stream. Native on iPad in every orientation, with an optional sidebar, and ready for iPhone Duo open or closed. Not for flight planning.</span></a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <nav class="keys">
+    <a href="https://fractaldoctor.com/" data-key="1" data-cmd="HOME">PF1=HOME</a>
+    <a href="https://apps.apple.com/ie/app/ads-b-scope/id6842455257" target="_blank" rel="noopener" data-key="2" data-cmd="STORE">PF2=APP STORE</a>
+    <a href="../" data-key="3" data-cmd="BACK CATALOGUE">PF3=CATALOGUE</a>
+  </nav>
+
+  <footer class="trailer">
+    <span>FONT: 3270 (RICARDO BANFFY, BSD)</span>
+    <span>GENERATED 2026-12-04 20:12 UTC</span>
+  </footer>
+
+</div>
+</body>
+</html>
